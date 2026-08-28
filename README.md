@@ -153,6 +153,8 @@ await session.handle({"t": "click", "x": 0.5, "y": 0.5})
 await stop_session("demo")
 ```
 
+
+
 ## Medium notes (same as Hub)
 
 - Homepage is public while logged out. Ready requires a real `uid` cookie, not anonymous `lo_…`.

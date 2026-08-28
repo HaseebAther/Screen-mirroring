@@ -1,0 +1,23 @@
+[project]
+name = "screen-mirror"
+version = "1.0.0"
+description = "Remote Chrome screen mirroring (UC + CDP screencast) extracted from Account Hub live login."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "seleniumbase>=4.48.2",
+    "patchright>=1.40.0",
+    "Pillow>=10.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["screen_mirror*"]
+
+[tool.setuptools.package-data]
+screen_mirror = ["static/*"]
